@@ -525,8 +525,8 @@ section{
 @media screen and (max-width:768px){
 
     .navbar{
-        flex-direction: column;
-        gap: 15px;
+        flex-direction: row;
+        gap: 30px;
         padding: 20px;
     }
      .menu-btn{
@@ -534,7 +534,7 @@ section{
     }
     .nav-link{
         display: none;
-        flex-direction: column;
+        flex-direction: row;
         width: 100%;
         text-align: center;
         margin-top: 20px;
